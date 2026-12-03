@@ -100,7 +100,7 @@
 <h2 align="center">Estatísticas do GitHub</h2>
 
 <div align="center">
-  <img src="./profile/top-langs.svg" />
+  <img src="./profile/top-langs.svg" alt="Linguagens mais utilizadas" />
 </div>
 
 <br />
