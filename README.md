@@ -52,7 +52,21 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
+      <h3>Calculadora Full Stack</h3>
+      <p>Aplicação web integrada a uma API REST para realizar operações matemáticas e armazenar o histórico de cálculos em PostgreSQL.</p>
+      <p>Python · FastAPI · React · TypeScript · SQLAlchemy · PostgreSQL · Pytest · Vitest · GitHub Actions</p>
+      <a href="https://github.com/IsabelleLandini/calculadora-fullstack">
+        <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
+      </a>
+      &nbsp;
+      <a href="https://calculadora-fullstack-x1bg.onrender.com">
+        <img src="https://img.shields.io/badge/Demo-171421?style=flat-square&logo=render&logoColor=B58AEF" alt="Demo">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <h3>API Livros</h3>
       <p>API REST de gerenciamento de livros com autenticação HTTP Basic, cache Redis, tarefas assíncronas com Celery e mensageria Kafka.</p>
       <p>Python · FastAPI · SQLAlchemy · Redis · Celery · Kafka</p>
@@ -60,7 +74,9 @@
         <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
       </a>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td valign="top">
       <h3>API Foco</h3>
       <p>API para registrar sessões de foco, calcular métricas e gerar feedback automático com regras de negócio.</p>
       <p>Python · FastAPI · SQLAlchemy · SQLite · Pydantic · Pytest</p>
@@ -70,23 +86,12 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3>API Tarefas</h3>
       <p>API REST com operações CRUD, autenticação HTTP Basic e persistência em SQLite.</p>
       <p>Python · FastAPI · SQLAlchemy · Pydantic · Docker Compose</p>
       <a href="https://github.com/IsabelleLandini/api-tarefas-fastapi">
         <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Portal de Viagens</h3>
-      <p>Projeto frontend complementar para explorar destinos turísticos por listagem e páginas de detalhes.</p>
-      <p>Next.js · React · TypeScript · CSS Modules</p>
-      <a href="https://github.com/IsabelleLandini/portal-viagens-nextjs">
-        <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
-      </a>
-      <a href="https://portal-viagens-nextjs.vercel.app/">
-        <a href="https://portal-viagens-nextjs.vercel.app/"><img src="https://img.shields.io/badge/Demo-171421?style=flat-square&logo=vercel&logoColor=B58AEF" alt="Demo"></a>
       </a>
     </td>
   </tr>
@@ -95,7 +100,7 @@
 <h2 align="center">Estatísticas do GitHub</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsabelleLandini&layout=compact&card_width=320&langs_count=10&theme=dark&hide_border=false" />
+  <img src="./profile/top-langs.svg" />
 </div>
 
 <br />
