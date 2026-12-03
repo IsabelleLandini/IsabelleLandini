@@ -47,42 +47,46 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-        <strong>Books API</strong>
-        <p>API REST de gestion de livres avec authentification HTTP Basic, cache Redis, tâches asynchrones avec Celery et messagerie Kafka.</p>
-        <p>Python · FastAPI · SQLAlchemy · Redis · Celery · Kafka</p>
-        <a href="https://github.com/IsabelleLandini/books-api-fastapi">
-            <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
-        </a>
-    </td>
-    <td width="50%" valign="top">
-        <strong>Focus API</strong>
-        <p>API permettant d'enregistrer des sessions de concentration, de calculer des indicateurs et de générer des retours automatiques à partir de règles métier.</p>
-        <p>Python · FastAPI · SQLAlchemy · SQLite · Pydantic · Pytest</p>
-        <a href="https://github.com/IsabelleLandini/api-foco-produtividade">
-            <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
-        </a>
+    <td valign="top">
+      <h3>Calculatrice Full Stack</h3>
+      <p>Application web Full Stack intégrée à une API REST et à une base de données PostgreSQL, avec des opérations mathématiques et un historique des calculs.</p>
+      <p>Python · FastAPI · SQLAlchemy · PostgreSQL · React · TypeScript · Vitest</p>
+      <a href="https://github.com/IsabelleLandini/calculadora-fullstack">
+        <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
+      </a>
+      <a href="https://calculadora-fullstack-x1bg.onrender.com">
+        <img src="https://img.shields.io/badge/Demo-171421?style=flat-square&logo=render&logoColor=B58AEF" alt="Démo">
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-        <strong>Tasks API</strong>
-        <p>API REST avec opérations CRUD, authentification HTTP Basic et persistance des données avec SQLite.</p>
-        <p>Python · FastAPI · SQLAlchemy · Pydantic · Docker Compose</p>
-        <a href="https://github.com/IsabelleLandini/api-tarefas-fastapi">
-            <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
-        </a>
+    <td valign="top">
+      <h3>Books API</h3>
+      <p>API REST de gestion de livres avec authentification HTTP Basic, cache Redis, tâches asynchrones avec Celery et messagerie Kafka.</p>
+      <p>Python · FastAPI · SQLAlchemy · Redis · Celery · Kafka</p>
+      <a href="https://github.com/IsabelleLandini/books-api-fastapi">
+        <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
+      </a>
     </td>
-    <td width="50%" valign="top">
-        <strong>Portail de voyages</strong>
-        <p>Projet frontend complémentaire permettant de découvrir des destinations touristiques à travers des listes et des pages de détails.</p>
-        <p>Next.js · React · TypeScript · CSS Modules</p>
-        <a href="https://github.com/IsabelleLandini/portal-viagens-nextjs">
-            <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
-        </a>
-        <a href="https://portal-viagens-nextjs.vercel.app/">
-            <a href="https://portal-viagens-nextjs.vercel.app/"><img src="https://img.shields.io/badge/Demo-171421?style=flat-square&logo=vercel&logoColor=B58AEF" alt="Demo"></a>
-        </a>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>Focus API</h3>
+      <p>API permettant d'enregistrer des sessions de concentration, de calculer des indicateurs et de générer des retours automatiques à partir de règles métier.</p>
+      <p>Python · FastAPI · SQLAlchemy · SQLite · Pydantic · Pytest</p>
+      <a href="https://github.com/IsabelleLandini/api-foco-produtividade">
+        <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>Tasks API</h3>
+      <p>API REST avec opérations CRUD, authentification HTTP Basic et persistance des données avec SQLite.</p>
+      <p>Python · FastAPI · SQLAlchemy · Pydantic · Docker Compose</p>
+      <a href="https://github.com/IsabelleLandini/api-tarefas-fastapi">
+        <img src="https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B58AEF" alt="GitHub">
+      </a>
     </td>
   </tr>
 </table>
@@ -90,7 +94,7 @@
 <h2 align="center">Statistiques GitHub</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsabelleLandini&layout=compact&card_width=320&langs_count=10&theme=dark&hide_border=false" alt="Langages les plus utilisés">
+  <img src="./profile/top-langs.svg" alt="Langages les plus utilisés">
 </div>
 
 <div align="center">
