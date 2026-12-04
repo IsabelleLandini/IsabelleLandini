@@ -26,8 +26,7 @@
 <h2 align="left">Sobre Mim</h2>
 
 <p align="left">
-  Desenvolvedora Backend Python Júnior, com formação em Desenvolvimento Full Stack pela EBAC e foco na construção de APIs e aplicações Backend. Mantenho o Frontend como conhecimento complementar e sigo estudando para fortalecer meu aprendizado e ampliar minhas possibilidades de atuação.
-  <br><br>
+  Desenvolvedora Backend Python Júnior, com formação em Desenvolvimento Full Stack pela EBAC e foco na construção de APIs e aplicações Backend. Tenho conhecimentos em Frontend que complementam minha formação e ampliam minha compreensão sobre o desenvolvimento de aplicações. Atualmente, direciono meu desenvolvimento profissional ao aprofundamento em Python, APIs REST, bancos de dados e ferramentas do ecossistema Backend.<br><br>
   Sou organizada, proativa e adaptável, com facilidade para aprender, iniciativa e disposição para colaborar. Tenho interesse em explorar novas tecnologias, conhecer diferentes ferramentas e descobrir novas formas de resolver problemas por meio de projetos que me desafiem e contribuam para a minha evolução. Tenho disponibilidade e flexibilidade de horários, além de facilidade para lidar com mudanças de prioridade, imprevistos e prazos, mantendo o foco, a organização e o compromisso com as entregas.
 </p>
 

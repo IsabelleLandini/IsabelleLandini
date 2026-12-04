@@ -25,8 +25,7 @@
 <h2 align="left">About Me</h2>
 
 <p align="left">
-  Junior Python Backend Developer with Full Stack Development training from EBAC and a focus on building APIs and backend applications. I maintain frontend development as a complementary skill and continue studying new technologies and tools to deepen my knowledge and expand my professional opportunities.
-  <br><br>
+  Junior Python Backend Developer with Full Stack Development training from EBAC and a focus on building APIs and backend applications. I have frontend development knowledge that complements my training and broadens my understanding of application development. I am currently focusing my professional development on deepening my knowledge of Python, REST APIs, databases, and tools within the Backend ecosystem.<br><br>
   I am organized, proactive, and adaptable, with a willingness to learn, take initiative, and collaborate. I am interested in exploring new technologies, getting familiar with different tools, and discovering new ways to solve problems through projects that challenge me and contribute to my professional growth. I have flexible availability and can adapt to changing priorities, unexpected situations, and deadlines while maintaining focus, organization, and commitment to deliverables. 
 </p>
 
